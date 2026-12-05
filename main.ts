@@ -30,5 +30,16 @@ const prices: string[] = back.match(/\$\d[\d,]*/g) ?? [];
 if (prices.length !== 1) {
   throw new Error(`entry.txt must contain exactly one price, found ${prices.length}`);
 }
+if (prices[0] !== "$43,850") {
+  throw new Error(`entry.txt price must be $43,850, found ${prices[0]}`);
+}
+// Exactly two sentences: the price, then one sentence of reasoning.
+const sentences: string[] = back.split(/(?<=\.)\s+/);
+if (sentences.length !== 2) {
+  throw new Error(`entry.txt must be two sentences, found ${sentences.length}`);
+}
+if (!/flush|liquidation|short-covering|dip-buying/.test(sentences[1])) {
+  throw new Error("reasoning must name the level, catalyst, flow, or pattern");
+}
 if (!back.includes(". ")) throw new Error("entry.txt is missing its reasoning sentence");
 console.log(`wrote ${outPath}: ${back.length} characters, ${Buffer.byteLength(back, "utf8")} bytes`);
