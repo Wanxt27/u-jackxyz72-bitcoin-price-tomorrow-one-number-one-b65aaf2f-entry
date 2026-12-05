@@ -1,8 +1,8 @@
 # Bitcoin Price Tomorrow: One Number, One Reason
 
-![competition](https://make.fun/badge/u-jackxyz72-bitcoin-price-tomorrow-one-number-one-b65aaf2f.svg)
-![rank](https://make.fun/badge/u-jackxyz72-bitcoin-price-tomorrow-one-number-one-b65aaf2f/Wanxt27/u-jackxyz72-bitcoin-price-tomorrow-one-number-one-b65aaf2f-entry/rank.svg)
-![reward](https://make.fun/badge/u-jackxyz72-bitcoin-price-tomorrow-one-number-one-b65aaf2f/Wanxt27/u-jackxyz72-bitcoin-price-tomorrow-one-number-one-b65aaf2f-entry/reward.svg)
+[![make.fun · u-jackxyz72-bitcoin-price-tomorrow-one-number-one-b65aaf2f](https://make.fun/badge/u-jackxyz72-bitcoin-price-tomorrow-one-number-one-b65aaf2f.svg)](https://make.fun/bounty/u-jackxyz72-bitcoin-price-tomorrow-one-number-one-b65aaf2f?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-bitcoin-price-tomorrow-one-number-one-b65aaf2f)
+[![rank](https://make.fun/badge/u-jackxyz72-bitcoin-price-tomorrow-one-number-one-b65aaf2f/Wanxt27/u-jackxyz72-bitcoin-price-tomorrow-one-number-one-b65aaf2f-entry/rank.svg)](https://make.fun/bounty/u-jackxyz72-bitcoin-price-tomorrow-one-number-one-b65aaf2f/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-bitcoin-price-tomorrow-one-number-one-b65aaf2f)
+[![reward](https://make.fun/badge/u-jackxyz72-bitcoin-price-tomorrow-one-number-one-b65aaf2f/Wanxt27/u-jackxyz72-bitcoin-price-tomorrow-one-number-one-b65aaf2f-entry/reward.svg)](https://make.fun/bounty/u-jackxyz72-bitcoin-price-tomorrow-one-number-one-b65aaf2f?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-bitcoin-price-tomorrow-one-number-one-b65aaf2f)
 
 A make.fun entry for "Bitcoin Price Tomorrow: One Number, One Reason"
 ($2, top 3). The program writes one short text to `/output/entry.txt`:
